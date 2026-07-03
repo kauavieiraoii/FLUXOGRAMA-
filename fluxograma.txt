@@ -1,0 +1,258 @@
+programa {
+  funcao inicio() {
+    inteiro familia, modelo, opcao
+    cadeia Familia, Modelo, preco, lancamento, loja
+    logico valido
+
+    faca {
+      valido = falso
+
+      escreva("FLUXOGRAMA TÊNIS\n")
+      escreva("1. Jordan | 2. Dunk | 3. AF1 | 4. Yeezy | 5. MM6 Gats\n")
+      escreva("Escolha a Linha de Tênis: ")
+      leia(familia)
+
+      se (familia < 1 ou familia > 5) {
+        escreva("Linha invalida!\n")
+      }
+      senao {
+
+        escolha(familia) {
+
+          caso 1:
+            Familia = "Jordan"
+            escreva("1. Air Jordan 1 Low Travis Scott Olive | 2. Air Jordan 1 Low Travis Scott Canary | 3. Air Jordan 1 Low Fragment Design | 4. Air Jordan 1 Retro High Off-White Chicago | 5. Dior x Air Jordan 1 Low\n")
+            escreva("Escolha o modelo: ")
+            leia(modelo)
+
+            se (modelo == 1) {
+              Modelo = "Air Jordan 1 Low Travis Scott Olive"
+              preco = "4k"
+              lancamento = "2023"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 2) {
+              Modelo = "Air Jordan 1 Low Travis Scott Canary"
+              preco = "5.8k"
+              lancamento = "2024"
+              loja = "Hype"
+              valido = verdadeiro
+            }
+            senao se (modelo == 3) {
+              Modelo = "Air Jordan 1 Low Fragment Design"
+              preco = "9k"
+              lancamento = "2021"
+              loja = "Auth"
+              valido = verdadeiro
+            }
+            senao se (modelo == 4) {
+              Modelo = "Air Jordan 1 Retro High Off-White Chicago"
+              preco = "15k"
+              lancamento = "2017"
+              loja = "Resale"
+              valido = verdadeiro
+            }
+            senao se (modelo == 5) {
+              Modelo = "Dior x Air Jordan 1 Low"
+              preco = "60k"
+              lancamento = "2020"
+              loja = "Leilao"
+              valido = verdadeiro
+            }
+            pare
+
+          caso 2:
+            Familia = "Dunk"
+            escreva("1. Nike SB Dunk Low Chunky Dunky | 2. Nike Dunk Low Off-White Lot 11 | 3. Nike Dunk Low Off-White Lot 39 | 4. Stussy x Nike SB Dunk Low Cherry | 5. Staple x Nike SB Dunk Low Pigeon\n")
+            escreva("Escolha o modelo: ")
+            leia(modelo)
+
+            se (modelo == 1) {
+              Modelo = "Nike SB Dunk Low Chunky Dunky"
+              preco = "7.5k"
+              lancamento = "2020"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 2) {
+              Modelo = "Nike Dunk Low Off-White Lot 11"
+              preco = "6.5k"
+              lancamento = "2021"
+              loja = "SP"
+              valido = verdadeiro
+            }
+            senao se (modelo == 3) {
+              Modelo = "Nike Dunk Low Off-White Lot 39"
+              preco = "3.5k"
+              lancamento = "2021"
+              loja = "Droper"
+              valido = verdadeiro
+            }
+            senao se (modelo == 4) {
+              Modelo = "Stussy x Nike SB Dunk Low Cherry"
+              preco = "4k"
+              lancamento = "2020"
+              loja = "GOAT"
+              valido = verdadeiro
+            }
+            senao se (modelo == 5) {
+              Modelo = "Staple x Nike SB Dunk Low Pigeon"
+              preco = "20k"
+              lancamento = "2005"
+              loja = "Privado"
+              valido = verdadeiro
+            }
+            pare
+
+          caso 3:
+            Familia = "AF1"
+            escreva("1. Air Force 1 Travis Scott Cactus Jack | 2. Air Force 1 Off-White Volt | 3. Air Force 1 MoMA | 4. Air Force 1 Roc-A-Fella | 5. Air Force 1 Just Don\n")
+            escreva("Escolha o modelo: ")
+            leia(modelo)
+
+            se (modelo == 1) {
+              Modelo = "Air Force 1 Travis Scott Cactus Jack"
+              preco = "3k"
+              lancamento = "2019"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 2) {
+              Modelo = "Air Force 1 Off-White Volt"
+              preco = "4.5k"
+              lancamento = "2018"
+              loja = "GOAT"
+              valido = verdadeiro
+            }
+            senao se (modelo == 3) {
+              Modelo = "Air Force 1 MoMA"
+              preco = "12k"
+              lancamento = "2018"
+              loja = "Resale"
+              valido = verdadeiro
+            }
+            senao se (modelo == 4) {
+              Modelo = "Air Force 1 Roc-A-Fella"
+              preco = "5k"
+              lancamento = "2017"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 5) {
+              Modelo = "Air Force 1 Just Don"
+              preco = "3.5k"
+              lancamento = "2017"
+              loja = "GOAT"
+              valido = verdadeiro
+            }
+            pare
+
+          caso 4:
+            Familia = "Yeezy"
+            escreva("1. Yeezy Boost 350 V2 Zebra | 2. Yeezy Boost 350 Pirate Black | 3. Yeezy Boost 350 Turtle Dove | 4. Yeezy 700 Wave Runner | 5. Nike Air Yeezy 2 Red October\n")
+            escreva("Escolha o modelo: ")
+            leia(modelo)
+
+            se (modelo == 1) {
+              Modelo = "Yeezy Boost 350 V2 Zebra"
+              preco = "4.8k"
+              lancamento = "2017"
+              loja = "Vox"
+              valido = verdadeiro
+            }
+            senao se (modelo == 2) {
+              Modelo = "Yeezy Boost 350 Pirate Black"
+              preco = "3.5k"
+              lancamento = "2015"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 3) {
+              Modelo = "Yeezy Boost 350 Turtle Dove"
+              preco = "5k"
+              lancamento = "2015"
+              loja = "GOAT"
+              valido = verdadeiro
+            }
+            senao se (modelo == 4) {
+              Modelo = "Yeezy 700 Wave Runner"
+              preco = "4.5k"
+              lancamento = "2017"
+              loja = "StockX"
+              valido = verdadeiro
+            }
+            senao se (modelo == 5) {
+              Modelo = "Nike Air Yeezy 2 Red October"
+              preco = "30k"
+              lancamento = "2014"
+              loja = "Leilao"
+              valido = verdadeiro
+            }
+            pare
+
+          caso 5:
+            Familia = "MM6 Gats"
+            escreva("1. MM6 Maison Margiela White Gum | 2. MM6 Maison Margiela Black Gum | 3. MM6 Maison Margiela Brown Gum | 4. MM6 Maison Margiela Paint Splatter | 5. MM6 Maison Margiela Grey Suede\n")
+            escreva("Escolha o modelo: ")
+            leia(modelo)
+
+            se (modelo == 1) {
+              Modelo = "MM6 Maison Margiela White Gum"
+              preco = "3k"
+              lancamento = "2023"
+              loja = "MM6"
+              valido = verdadeiro
+            }
+            senao se (modelo == 2) {
+              Modelo = "MM6 Maison Margiela Black Gum"
+              preco = "3.2k"
+              lancamento = "2023"
+              loja = "MM6"
+              valido = verdadeiro
+            }
+            senao se (modelo == 3) {
+              Modelo = "MM6 Maison Margiela Brown Gum"
+              preco = "3.1k"
+              lancamento = "2023"
+              loja = "MM6"
+              valido = verdadeiro
+            }
+            senao se (modelo == 4) {
+              Modelo = "MM6 Maison Margiela Paint Splatter"
+              preco = "4k"
+              lancamento = "2024"
+              loja = "MM6"
+              valido = verdadeiro
+            }
+            senao se (modelo == 5) {
+              Modelo = "MM6 Maison Margiela Grey Suede"
+              preco = "2.9k"
+              lancamento = "2024"
+              loja = "MM6"
+              valido = verdadeiro
+            }
+            pare
+        }
+
+        se (modelo < 1 ou modelo > 5) {
+          escreva("Opcao invalida!\n")
+        }
+
+        se (valido) {
+          escreva("\n--- SEU TENIS ---\n")
+          escreva("Linha: ", Familia)
+          escreva("\nModelo: ", Modelo)
+          escreva("\nPreco: ", preco)
+          escreva("\nLancamento: ", lancamento)
+          escreva("\nOnde: ", loja, "\n")
+        }
+      }
+
+      escreva("\nVoltar? 1-Sim 2-Nao: ")
+      leia(opcao)
+      limpa()
+
+    } enquanto (opcao == 1)
+  }
+}
